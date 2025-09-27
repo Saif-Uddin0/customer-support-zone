@@ -15,8 +15,8 @@ const TaskStatus = ({progress, handleResolved }) => {
               key={ticket.id}
               className="bg-white p-3 rounded shadow flex flex-col justify-between items-center space-y-4"
             >
-              <div className='flex justify-center gap-5'>
-                <h2 className="text-sm font-medium">{ticket.title}</h2>
+              <div className='flex justify-center gap-5 text-black'>
+                <h2 className="text-sm font-medium ">{ticket.title}</h2>
                 <button><i class="fa-solid fa-trash"></i></button>
               </div>
               <button
