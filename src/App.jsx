@@ -22,7 +22,6 @@ console.log(customerData)
 function App() {
 
   const [task, setTask] = useState(customerData);
-  const [incri, setincri] = useState(1);
   const [progress, setProgress] = useState([])
   const [resovle, setResolved] = useState([])
 
@@ -33,8 +32,13 @@ function App() {
   }
 
 
-  const handleResolved =()=>{
-
+  const handleResolved =(index)=>{
+    const task = progress[index];
+    setResolved([...resovle , task]);
+    const newProgress = [...progress];
+    newProgress.splice(index, 1);
+    setProgress(newProgress);
+    alert(task.title + ' moved to Resolved');
   }
 
 
@@ -46,7 +50,8 @@ function App() {
 
       <Navbar></Navbar>
       <div className='bg-gray-200 py-40 px-10'>
-        <Banner incri={incri}
+        <Banner 
+        progress={progress}
           resovle={resovle}
         ></Banner>
 
@@ -64,9 +69,11 @@ function App() {
             <TaskStatus
               customerData={customerData}
               progress={progress}
-              handleProgress={handleProgress}
+              handleResolved={handleResolved}
             ></TaskStatus>
-            <ResolvedTask></ResolvedTask>
+            <ResolvedTask
+            resovle={resovle}
+            ></ResolvedTask>
           </div>
         </div>
       </div>

@@ -2,7 +2,7 @@ import React from 'react';
 import Img1 from '../../assets/vector1.png'
 import Img2 from '../../assets/vector2.png'
 
-const Banner = ({ incri, resovle }) => {
+const Banner = ({ progress, resovle }) => {
     
     return (
         <div className="grid grid-cols-2 gap-6 mb-6 max-w[1200px] mx-auto">
@@ -13,7 +13,7 @@ const Banner = ({ incri, resovle }) => {
                     </div>
                     <div className=''>
                         <h2 className="text-lg">In-progress</h2>
-                        <p className="text-4xl font-bold">{incri.length}</p>
+                        <p className="text-4xl font-bold">{progress.length}</p>
                     </div>
                     <div className='w-full '>
                         <img className='rotate-y-180' src={Img1} alt="" />
