@@ -34,13 +34,13 @@ const Footer = () => {
                                 <li>Join Us</li>
                             </ul>
                         </div>
-                        <div className="">
+                        <div className="space-y-2">
                             <p className="text-[#FFFFFF]  text-lg ">Social Links</p>
-                            <div className="">
-                                <img className="mt-3" src="" alt="" />
-                                <img className="py-2" src="" alt="" />
-                                <img src="" alt="" />
-                                <img className="py-2" src="" alt="" />
+                            <div className="space-y-1">
+                                <p className='text-gray-500 text-sm font-semibold '><span className='text-white rounded-full mr-2'><i class="fa-brands fa-square-x-twitter rounded-full"></i></span>@CS — Ticket System</p>
+                                <p className='text-gray-500 text-sm font-semibold '><span className='text-white rounded-full mr-2'><i class="fa-brands fa-instagram"></i></span>@CS — Ticket System</p>
+                                <p className='text-gray-500 text-sm font-semibold '><span className='text-white rounded-full mr-2'><i class="fa-brands fa-facebook"></i></span>@CS — Ticket System</p>
+                                <p className='text-gray-500 text-sm font-semibold '><span className='text-white rounded-full mr-2'><i class="fa-solid fa-envelope"></i></span>support@cst.com</p>
                             </div>
                         </div>
                     </div>

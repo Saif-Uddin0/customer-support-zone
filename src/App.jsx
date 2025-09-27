@@ -6,6 +6,7 @@ import CustomerData from './component/CustomerData/CustomerData'
 import TaskStatus from './component/Task Status/TaskStatus'
 import ResolvedTask from './component/ResolvedTask/ResolvedTask'
 import Footer from './component/Footer/Footer'
+  import { toast, ToastContainer } from 'react-toastify';
 
 
 
@@ -28,7 +29,7 @@ function App() {
   const handleProgress=(task) => {
     setProgress([...progress, task]);
 
-    alert(task.title + " added to Task Status");
+    toast(task.title + " added to Task Status");
   }
 
 
@@ -38,7 +39,7 @@ function App() {
     const newProgress = [...progress];
     newProgress.splice(index, 1);
     setProgress(newProgress);
-    alert(task.title + ' moved to Resolved');
+    toast(task.title + ' moved to Resolved');
   }
 
 
@@ -79,6 +80,8 @@ function App() {
       </div>
       <Footer></Footer>
 
+
+    <ToastContainer></ToastContainer>
     </>
   )
 }
