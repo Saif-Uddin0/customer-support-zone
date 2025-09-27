@@ -17,7 +17,7 @@ const CustomerInfo = ({ customer, handleProgress }) => {
                 <div>
                     <p className='text-sm text-gray-400'>{customer.description}</p>
                 </div>
-                <div className='flex justify-between items-center'>
+                <div className='md:flex  justify-between items-center'>
                     <div className='md:flex   gap-4 items-center'>
                         <p className='text-sm text-gray-500'>#{customer.id}</p>
                         <span
@@ -32,7 +32,7 @@ const CustomerInfo = ({ customer, handleProgress }) => {
                     </div>
                     <div className='flex gap-4 items-center'>
                         <p className='text-gray-400 text-sm'>{customer.assignee}</p>
-                        <div className='flex text-gray-500 text-sm gap-1'>
+                        <div className='hidden md:block  text-gray-500 text-sm gap-1'>
                             <span className='hidden md:block'>
                                 <i className="fa-solid fa-calendar"></i>
                             </span>

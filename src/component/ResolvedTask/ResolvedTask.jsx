@@ -1,6 +1,6 @@
 import React from 'react';
 
-const ResolvedTask = ({resovle}) => {
+const ResolvedTask = ({resovle }) => {
     
     return (
         <div className='space-y-1.5'>

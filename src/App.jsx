@@ -43,6 +43,8 @@ function App() {
   }
 
 
+
+
   return (
 
 
@@ -74,6 +76,7 @@ function App() {
             ></TaskStatus>
             <ResolvedTask
             resovle={resovle}
+            
             ></ResolvedTask>
           </div>
         </div>
